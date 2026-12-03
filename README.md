@@ -2,7 +2,7 @@
 
 
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=4ADE80&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ramsha;Technical+Developer;ML+%26+Data+Analytics+Developer;Web+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=4ADE80&center=true&vCenter=true&width=700&lines=Hi%2C+Ramsha Oad;Technical+Developer;ML+%26+Data+Analytics+Developer;Web+Developer" alt="Typing SVG" />
 
 ![Location](https://img.shields.io/badge/Calgary,_Alberta-0d1117?style=for-the-badge&logo=googlemaps&logoColor=4ADE80)
 ![Status](https://img.shields.io/badge/Now_building-ParkSpot-0d1117?style=for-the-badge&logo=github&logoColor=4ADE80)
