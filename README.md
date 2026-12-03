@@ -7,11 +7,9 @@
 
 ## `> ABOUT`
 
-```bash
-$ cat about.txt
-I'm Ramsha, a developer who likes turning ideas into things people can
-actually use: real-time apps, small AI models, and clean, friendly interfaces.
-Always learning, always shipping, usually with a cup of coffee nearby. ☕
+```
+
+Hi, I'm Ramsha! I'm a developer who loves building apps and learning new tech.
 ```
 
 ---
