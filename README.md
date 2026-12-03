@@ -1,15 +1,9 @@
 <div align="center">
 
+# `> Ramsha Oad ` 👩🏽‍💻
 
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=4ADE80&center=true&vCenter=true&width=700&lines=Hi%2C+Ramsha Oad;Technical+Developer;ML+%26+Data+Analytics+Developer;Web+Developer" alt="Typing SVG" />
-
-![Location](https://img.shields.io/badge/Calgary,_Alberta-0d1117?style=for-the-badge&logo=googlemaps&logoColor=4ADE80)
-![Status](https://img.shields.io/badge/Now_building-ParkSpot-0d1117?style=for-the-badge&logo=github&logoColor=4ADE80)
-
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=4ADE80&center=true&vCenter=true&width=700&lines=Software+Developer;ML+%26+Data+Analytics+Developer;Web+Developer" alt="Typing SVG" />
 </div>
-
----
 
 ## `> ABOUT`
 
@@ -27,7 +21,7 @@ Always learning, always shipping, usually with a cup of coffee nearby. ☕
 | | Role | Toolbox |
 |---|---|---|
 | 🛠️ | **Technical Developer** | React · TypeScript · Tailwind CSS · AWS Amplify |
-| 🤖 | **ML & Data Analytics Developer** | Machine Learning · Data Cleaning · AI |
+| 🤖 | **ML & Data Analytics Developer** | Python · TensorFlow.js · SQLite |
 | 🌐 | **Web Developer** | JavaScript · HTML · CSS · Bootstrap · GitHub Pages |
 
 ---
@@ -75,9 +69,9 @@ Always learning, always shipping, usually with a cup of coffee nearby. ☕
 
 | | |
 |---|---|
-| 🅿️ **[ParkSpot](https://github.com/oadramsha/Parkspot-)** | Real-time parking availability with AI photo verification. <br>`React` `Node.js` `Socket.io` `TensorFlow.js` |
-| 💸 **SubScout** | A desktop app for keeping subscriptions and spending in check. <br>`Java` `JavaFX` `JUnit` |
-| 🎯 **[FocusNudge](https://github.com/oadramsha/FocusNudge)** | A Swift project in progress. <br>`Swift` `Xcode` |
+| **[ParkSpot](https://github.com/oadramsha/Parkspot-)** | Real-time parking availability with AI photo verification. <br>`React` `Node.js` `Socket.io` `TensorFlow.js` |
+| **SubScout** | A desktop app for keeping subscriptions and spending in check. <br>`Java` `JavaFX` `JUnit` |
+| **[FocusNudge](https://github.com/oadramsha/FocusNudge)** | A Swift project in progress. <br>`Swift` `Xcode` |
 
 ---
 
