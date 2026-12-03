@@ -27,7 +27,7 @@ Always learning, always shipping, usually with a cup of coffee nearby. ☕
 | | Role | Toolbox |
 |---|---|---|
 | 🛠️ | **Technical Developer** | React · TypeScript · Tailwind CSS · AWS Amplify |
-| 🤖 | **ML & Data Analytics Developer** | Python · TensorFlow.js · SQLite |
+| 🤖 | **ML & Data Analytics Developer** | Machine Learning · Data Cleaning · AI |
 | 🌐 | **Web Developer** | JavaScript · HTML · CSS · Bootstrap · GitHub Pages |
 
 ---
